@@ -46,4 +46,5 @@ A review grade (A Review now, B Plan, C Qualify, D Monitor, H Hold) for every ra
 One Harvard added as the fourth key on every section: federated for a decentralized University, with what the Schools keep, what is shared across Harvard, how it is coordinated and how we know it works, plus the three One Harvard principles.
 
 ## Version 1.7 · December 21, 2026
+The goal notice now shows the new odds as soon as the goal changes.
 One planning state: choosing a planning case or moving the goal re-renders the view, so the Leadership headline, charts, readiness, reports and segment totals always agree; each case states its assumptions for both the chance a gift closes and gift size. Hold is now a control: the 264 identified prospects show 261 cleared for review and 3 on hold, and held prospects are left out of suggestions, trip lists and the portfolio review list, with a notice on their profile. School agreements now separate contract revenue, staff cost, the approved rate subsidy, unfunded overages, other service costs and the cost-recovery rate.

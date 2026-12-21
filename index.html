@@ -950,7 +950,7 @@ function setScen(k){SCN=k;const c=SCEN[k];SIMA.m=1;SIMA.cv=c.cv;SIMA.lo=c.lo;SIM
 /* one planning state: any change re-renders the whole view, so every KPI, chart, report and readiness check agrees */
 function reRender(sec){render();const el=sec&&document.getElementById(sec);window.scrollTo({top:el?el.getBoundingClientRect().top+scrollY-56:0,behavior:'instant'})}
 const _gc=goalCtl;goalCtl=function(){return _gc().replace('<p class="sub" id="goalh">',`<div class="chips scen" role="group" aria-label="Planning case">${Object.entries(SCEN).map(([k,c])=>`<button type="button" class="chip${SCN==k?' on':''}" data-scen="${k}" title="${esc(c.d)}">${c.k}</button>`).join('')}<span class="sub">${esc(SCEN[SCN].d)}</span></div><p class="sub" id="goalh">`)};
-document.addEventListener('change',e=>{if(e.target.id=='goalr'){const s=e.target.closest('section');reRender(s&&s.id)}});
+document.addEventListener('change',e=>{if(e.target.id=='goalr'){GOAL=+e.target.value*1e9;const s=e.target.closest('section');reRender(s&&s.id);toast(`${SCEN[SCN].k}: ${pct(reach())} of simulated campaigns reach ${M(GOAL)}`)}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-scen]');if(!b)return;setScen(b.dataset.scen);const s=b.closest('section');reRender(s&&s.id);toast(`${SCEN[SCN].k}: ${pct(reach())} of simulated campaigns reach ${M(GOAL)}`)});
 const _fr=CH.feas.read;CH.feas.read=()=>_fr()+` Planning case: <b>${SCEN[SCN].k}</b> (${SCEN[SCN].d.toLowerCase()}) Three cases are kept ready so the plan does not have to be rebuilt when markets move.`;
 
