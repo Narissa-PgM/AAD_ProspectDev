@@ -32,3 +32,6 @@ One capacity definition (the unassigned top-band count is now 264 prospects rate
 
 ## Version 1.2 · December 21, 2026
 Two-minute summary at the top of This role; a What is real and what is synthetic panel; lift shown against its base rate; service table marks today's gaps against the 90% goal; fairness check on the model by School and constituent type, with who reviews it and how often; the database-overlap saving and a contract decision calendar in the budget section; a step-by-step cross-School clearance case; Try-a-role buttons on every view; the campaign goal labeled synthetic and adjustable.
+
+## Version 1.3 · December 21, 2026
+How every measure is reviewed (four design rules, five questions, causes ruled out in order, no re-litigation) in responsibility 6; six alerts that reach the AVP, with thresholds, recipients, agreed responses and today's status, in Pipeline health; and a three-question test (who decides, what benefit, how we would know) for all twelve reports.
