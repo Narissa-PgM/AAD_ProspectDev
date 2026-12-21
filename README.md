@@ -9,7 +9,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - **Start here row:** Leadership view (the AVP, and the landing page), This role, Gift officer view, Team view, Prospect profile, Reports.
 - **Section bar:** six areas that follow the posting's thirteen responsibilities in its own order. Each menu lists the responsibilities first, then the related sections in other views.
 - **This role:** one section per responsibility, opening with the posting's exact words.
-- **Three keys** under every section: SMARTER, AA&D values (from the posting) and SWOT, plus standard procedures (owner, trigger, steps, standard time, check, escalation).
+- **Four keys** under every section: SMARTER, AA&D values (from the posting), SWOT and One Harvard (what the Schools keep, what is shared, how it is coordinated, how we know it works), plus standard procedures (owner, trigger, steps, standard time, check, escalation).
 - **Viewing as:** switch roles to see access change. One access matrix (Who sees what) governs every view, section, popup, report and admin action. This is a demonstration in a static page, not security; in practice Harvard's identity system and the CRM's roles would enforce it.
 - **Prospect numbers:** every number opens its own synthetic record: brief, research requests, scores and reasons, relationships, owner and moves, communication history, sensitive notes (by role) and audit trail. P-20614 also carries a full written narrative.
 - **Full index:** opens on a map of the work (six views, grouped by the posting's six areas, with how many items sit inside each section). Search, or filter by nine types: sections, responsibilities, decisions, reports, charts, procedures, plan and calendar items, projects and AI uses, and the data dictionary.
@@ -41,3 +41,9 @@ Three planning cases for the campaign (base, downturn, strong market) that re-ru
 
 ## Version 1.5 · December 21, 2026
 A review grade (A Review now, B Plan, C Qualify, D Monitor, H Hold) for every rated prospect, from six weighted parts of the record, shown in the portfolio and on each profile, with three human checkpoints; separate workflows by relationship type (principal, major, leadership annual, foundations and corporations), whose modeled opportunity adds up to the campaign simulation's average; foundations and corporations routed on their own list by program fit; and guardrails for using benchmarks.
+
+## Version 1.6 · December 21, 2026
+One Harvard added as the fourth key on every section: federated for a decentralized University, with what the Schools keep, what is shared across Harvard, how it is coordinated and how we know it works, plus the three One Harvard principles.
+
+## Version 1.7 · December 21, 2026
+One planning state: choosing a planning case or moving the goal re-renders the view, so the Leadership headline, charts, readiness, reports and segment totals always agree; each case states its assumptions for both the chance a gift closes and gift size. Hold is now a control: the 264 identified prospects show 261 cleared for review and 3 on hold, and held prospects are left out of suggestions, trip lists and the portfolio review list, with a notice on their profile. School agreements now separate contract revenue, staff cost, the approved rate subsidy, unfunded overages, other service costs and the cost-recovery rate.
