@@ -6,11 +6,12 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `career-profile.html` · the experience behind it
 
 ## How it is organized
-- **Start here row:** Leadership view (the AVP), This role, Gift officer view, Team view, Prospect profile, Reports.
+- **Start here row:** Leadership view (the AVP, and the landing page), This role, Gift officer view, Team view, Prospect profile, Reports.
 - **Section bar:** six areas that follow the posting's thirteen responsibilities in its own order. Each menu lists the responsibilities first, then the related sections in other views.
 - **This role:** one section per responsibility, opening with the posting's exact words.
 - **Three keys** under every section: SMARTER, AA&D values (from the posting) and SWOT, plus standard procedures (owner, trigger, steps, standard time, check, escalation).
-- **Viewing as:** switch roles to see access change (for example, sensitive notes on the prospect profile).
+- **Viewing as:** switch roles to see access change. One access matrix (Who sees what) governs every view, section, popup, report and admin action. This is a demonstration in a static page, not security; in practice Harvard's identity system and the CRM's roles would enforce it.
+- **Prospect numbers:** every number opens its own synthetic record: brief, research requests, scores and reasons, relationships, owner and moves, communication history, sensitive notes (by role) and audit trail. P-20614 also carries a full written narrative.
 - **Full index:** opens on a map of the work (six views, grouped by the posting's six areas, with how many items sit inside each section). Search, or filter by nine types: sections, responsibilities, decisions, reports, charts, procedures, plan and calendar items, projects and AI uses, and the data dictionary.
 - **Section menus:** each opens with its area, then the posting's responsibilities, then the related sections in every other view, each with a one-line description.
 
@@ -19,5 +20,15 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 
 ## Methods
 - **Predictive model:** logistic regression on ten giving and engagement signals, trained on 70% of 6,000 synthetic records and tested on the other 30%. Reported as AUC and decile lift. No age, gender, race or zip code.
-- **Campaign feasibility:** 400 simulated campaigns from the rated pipeline, with an illustrative goal; gift range chart against the 3-to-1 prospect rule.
-- **Service:** six research request types with standards; six-check release gate.
+- **Capacity:** one definition for every count, chart and list ($5M and up, $1M and up, $250K and up, $100K and up).
+- **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 400 simulated five-year campaigns; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
+- **Service:** six research request types with standards in business days (weekends and an illustrative University holiday calendar skipped); completed on-time and open overdue reported separately; six-check release gate.
+- **School agreements:** hours logged against each fee-based agreement, contract value at an illustrative hourly rate, pace to June 30, exhaustion date, unfunded service and the decision due.
+- **Projects, budget and capacity:** six projects with owner, milestones, staff hours, budget plan and forecast, dependency, decision gate, expected outcome and cost per outcome, tied to the FY27 budget and the 70/20/10 staff-time split.
+- **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 1.1 · December 21, 2026
+One capacity definition (the unassigned top-band count is now 264 prospects rated $5M and up); adjustable campaign goal reconciled with the gift range chart and simulation; every prospect number opens its own record; one access matrix across views, reports and admin actions; business-day service measures; School agreement decisions; projects tied to budget and staff time; Team help; Leadership view as the landing page; mobile, print and accessibility checks (axe, WCAG 2 AA: no serious issues).
+
+## Version 1.2 · December 21, 2026
+Two-minute summary at the top of This role; a What is real and what is synthetic panel; lift shown against its base rate; service table marks today's gaps against the 90% goal; fairness check on the model by School and constituent type, with who reviews it and how often; the database-overlap saving and a contract decision calendar in the budget section; a step-by-step cross-School clearance case; Try-a-role buttons on every view; the campaign goal labeled synthetic and adjustable.
