@@ -11,7 +11,8 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - **This role:** one section per responsibility, opening with the posting's exact words.
 - **Three keys** under every section: SMARTER, AA&D values (from the posting) and SWOT, plus standard procedures (owner, trigger, steps, standard time, check, escalation).
 - **Viewing as:** switch roles to see access change (for example, sensitive notes on the prospect profile).
-- **Full index** with search; data dictionary terms, charts, procedures and reports open as popups.
+- **Full index:** opens on a map of the work (six views, grouped by the posting's six areas, with how many items sit inside each section). Search, or filter by nine types: sections, responsibilities, decisions, reports, charts, procedures, plan and calendar items, projects and AI uses, and the data dictionary.
+- **Section menus:** each opens with its area, then the posting's responsibilities, then the related sections in every other view, each with a one-line description.
 
 ## What is real and what is not
 Every prospect, School, gift officer and figure is **synthetic**, generated from a fixed seed, so every reader sees the same numbers. Schools are lettered, not named. Published facts link to their sources (Harvard Magazine on FY2026 giving, the Apra Principles of Ethics and Compliance, and Harvard's Information Security Policy) and were checked December 21, 2026. It is a proposal, not an approved plan, and holds no real donor data.
