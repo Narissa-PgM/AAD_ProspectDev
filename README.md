@@ -35,3 +35,9 @@ Two-minute summary at the top of This role; a What is real and what is synthetic
 
 ## Version 1.3 · December 21, 2026
 How every measure is reviewed (four design rules, five questions, causes ruled out in order, no re-litigation) in responsibility 6; six alerts that reach the AVP, with thresholds, recipients, agreed responses and today's status, in Pipeline health; and a three-question test (who decides, what benefit, how we would know) for all twelve reports.
+
+## Version 1.4 · December 21, 2026
+Three planning cases for the campaign (base, downturn, strong market) that re-run the simulation; trip planning in the Gift officer view, ranking regions by readiness and urgency rather than gift size alone, with a who-to-see list and a one-click trip-list request; field signals in the Team view, where colleagues' observations and news are checked by a researcher before reaching a record (nothing about health, family or personal life is recorded); and one University ID across Schools in responsibility 11, linking records without merging them.
+
+## Version 1.5 · December 21, 2026
+A review grade (A Review now, B Plan, C Qualify, D Monitor, H Hold) for every rated prospect, from six weighted parts of the record, shown in the portfolio and on each profile, with three human checkpoints; separate workflows by relationship type (principal, major, leadership annual, foundations and corporations), whose modeled opportunity adds up to the campaign simulation's average; foundations and corporations routed on their own list by program fit; and guardrails for using benchmarks.
