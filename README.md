@@ -42,6 +42,14 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
 
+## Version 4.1 · December 22, 2026
+- From an executive review edition of this sample: the readiness section, the campaign exhibit and the opening now give the same recommendation in the same words. "With planned project results" follows the decisions made in the portfolio simulator, and the opening updates when they change. A planning-case menu sits on the opening.
+- 261 now reads "cleared for review, not yet approved outreach". The remaining "announce at 70%" wording is gone.
+- The campaign exhibit adds what must be true before the model is used for real: calibration and a Brier score, a time hold-out, a pilot for the assumed stage moves, and recalibration on Harvard's last campaign. The convergence check is labeled as a stability check, not validation.
+- The One Harvard exhibit adds the worked clearance case for one prospect shared by two Schools.
+- A guard so a prospect listed in two work packages is moved once and restored to its true stage after each simulation.
+- Small drawings on the three exhibit tiles. "What is real" is now "Data and sources".
+
 ## Version 4.0 · December 22, 2026
 - Rebuilt the first screen around one decision, with readiness bars, the recommendation, four numbers and three exhibits. Everything else moved one click away into "More from this sample", the menus and the Full index. Dropped the fiscal-year countdown.
 - Corrected terms. AUC is ranking strength, not accuracy. The 52% to 66% change is modeled, a scenario estimate and not realized impact. The 70% line is an illustrative review threshold, not Harvard policy and not enough on its own. 261 and 567 are named as different groups. Automation hours are shown as estimated gross and net after checking, with verified net only from the Phase 0 baseline.
