@@ -21,14 +21,25 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 ## Methods
 - **Predictive model:** logistic regression on ten giving and engagement signals, trained on 70% of 6,000 synthetic records and tested on the other 30%. Reported as AUC and decile lift. No age, gender, race or zip code.
 - **Capacity:** one definition for every count, chart and list ($5M and up, $1M and up, $250K and up, $100K and up).
-- **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 400 simulated five-year campaigns; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
+- **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 400 simulated five-year campaigns, with common random numbers so a change to one group of prospects shows its own effect, and held prospects excluded; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
 - **Service:** six research request types with standards in business days (weekends and an illustrative University holiday calendar skipped); completed on-time and open overdue reported separately; six-check release gate.
 - **School agreements:** hours logged against each fee-based agreement, contract value at an illustrative hourly rate, pace to June 30, exhaustion date, unfunded service and the decision due.
-- **Portfolio, programs and projects:** four programs and sixteen projects tied to the posting's priorities, with a 2027 roadmap, five stage gates, a RAID log, benefits from baseline to target, a monthly team capacity heatmap (projects sequenced so each team stays near its 20% project time) and budget variance. Structured on the PMI portfolio and program standards.
+- **Portfolio, programs and projects:** four programs, fifteen change projects and one ongoing workstream (PJ7, quarterly portfolio reviews). Under Schools and resources, with a shortcut from Direction and team.
+  - **Prioritize and decide:** five weighted criteria re-rank the projects. Each project can be approved, accelerated, continued to its next gate, deferred or stopped (privacy and compliance work is protected). Every decision recalculates project hours, peak team load, FY27 spend, dependent milestones, benefits and the simulated campaign odds.
+  - **Program contribution maps:** how each project's target adds up to its program's benefit. PJ4 is split into two work packages (principal gift opportunities, and campaign coverage gaps at the levels short of 3:1), and both feed the PJ8 readiness simulation.
+  - **Project records:** every project number opens its own record with scope, schedule, money, dependencies, change control, acceptance, benefits, and a 90-day stabilization for system changes.
+  - **Capacity:** monthly load by team, options to test (delay PJ15, move PJ16, borrow improvement time, protect service in peak months) and a recommended leveling, calendar 2027 hours reconciled with the FY27 and FY28 budgets, and the FY27 variance split into recurring savings, timing, deferred spending and uncommitted contingency.
+  - **Stage gates:** a tailored model informed by PMI's standards (PMI does not prescribe these five gates). Status reads as readiness to start, since nothing has started as of December 21, 2026.
 - **The situation, from published sources:** where the role sits in AA&D and UDAS, FY2024 to FY2026 giving and federal research revenue, the 2025 to 2026 changes, and what they mean for prospect development (marked as my reading).
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 2.2 · December 21, 2026
+- The portfolio works as one decision tool: weighted prioritization with five decisions, dependencies that cascade, monthly capacity options, fiscal-year reconciliation and an honest budget variance.
+- PJ7 reclassified as ongoing operations. PJ4 split into two work packages that feed the campaign simulation. Benefits register with owners, actuals, realization and review dates.
+- Campaign simulation uses common random numbers, so one project's effect is visible. Held prospects are excluded and shown as conditional pipeline. One 70% readiness threshold throughout.
+- Fixes: the Full index opens the section (no duplicate popup), cards that open nothing are no longer styled as buttons, project links open project records, evidence folded into expanders.
 
 ## Version 2.1 · December 21, 2026
 - Cited research layer (44 sources), a new section on the University's position, benchmarks, campaign peers, AI and privacy evidence.
