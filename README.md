@@ -16,7 +16,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - **Section menus:** each lists the posting's job responsibilities, then the working sections whose home is that area. Every section appears in exactly one menu, with no numbers. Each section carries a short breadcrumb (view › area).
 
 ## What is real and what is not
-Every prospect, School, gift officer and figure is **synthetic**, generated from a fixed seed, so every reader sees the same numbers. Schools are lettered, not named. Published facts link to their sources (Harvard Magazine on FY2026 giving, the Apra Principles of Ethics and Compliance, and Harvard's Information Security Policy) and were checked December 21, 2026. It is a proposal, not an approved plan, and holds no real donor data.
+Every prospect, School, gift officer and figure is **synthetic**, generated from a fixed seed, so every reader sees the same numbers. Schools are lettered, not named. Published facts link to their sources (44 sources: Harvard's own postings, Gazette, Crimson, Harvard Magazine and financial reports, Apra, CASE, PMI, peer universities and labeled vendor surveys) and were checked December 21, 2026. Items no public source confirms (who holds the UDAS AVP role, team size, Harvard's clearance policy) are left out on purpose. It is a proposal, not an approved plan, and holds no real donor data.
 
 ## Methods
 - **Predictive model:** logistic regression on ten giving and engagement signals, trained on 70% of 6,000 synthetic records and tested on the other 30%. Reported as AUC and decile lift. No age, gender, race or zip code.
@@ -24,8 +24,16 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 400 simulated five-year campaigns; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
 - **Service:** six research request types with standards in business days (weekends and an illustrative University holiday calendar skipped); completed on-time and open overdue reported separately; six-check release gate.
 - **School agreements:** hours logged against each fee-based agreement, contract value at an illustrative hourly rate, pace to June 30, exhaustion date, unfunded service and the decision due.
-- **Projects, budget and capacity:** six projects with owner, milestones, staff hours, budget plan and forecast, dependency, decision gate, expected outcome and cost per outcome, tied to the FY27 budget and the 70/20/10 staff-time split.
+- **Portfolio, programs and projects:** four programs and sixteen projects tied to the posting's priorities, with a 2027 roadmap, five stage gates, a RAID log, benefits from baseline to target, a monthly team capacity heatmap (projects sequenced so each team stays near its 20% project time) and budget variance. Structured on the PMI portfolio and program standards.
+- **The situation, from published sources:** where the role sits in AA&D and UDAS, FY2024 to FY2026 giving and federal research revenue, the 2025 to 2026 changes, and what they mean for prospect development (marked as my reading).
+- **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
+- **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 2.1 · December 21, 2026
+- Cited research layer (44 sources), a new section on the University's position, benchmarks, campaign peers, AI and privacy evidence.
+- Portfolio, program and project management: four programs, sixteen projects, roadmap, stage gates, RAID, benefits, capacity and budget.
+- An end page closing every one of the 37 sections.
 
 ## Version 1.1 · December 21, 2026
 One capacity definition (the unassigned top-band count is now 264 prospects rated $5M and up); adjustable campaign goal reconciled with the gift range chart and simulation; every prospect number opens its own record; one access matrix across views, reports and admin actions; business-day service measures; School agreement decisions; projects tied to budget and staff time; Team help; Leadership view as the landing page; mobile, print and accessibility checks (axe, WCAG 2 AA: no serious issues).
