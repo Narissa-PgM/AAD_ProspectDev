@@ -5,6 +5,10 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `index.html` · the work sample (single file, opens in any modern browser)
 - `career-profile.html` · the experience behind it
 
+## The first screen
+- **One-screen brief:** a one-sentence conclusion, four headline numbers, six tiles in the posting's own areas and order, three research tiles (what has worked, methods ranked, international prospects) and the dated decisions for the AVP.
+- **Popups hold the details.** Every tile, number, source and in-page step opens in place. A popup opened from a popup has a Back button. Sources open as popups with what they say, the kind of evidence and the date, never as outside links. Only the menus, the Start here row, the Full index and the pager move between sections.
+
 ## How it is organized
 - **Start here row:** Leadership view (the AVP, and the landing page), This role, Gift officer view, Team view, Prospect profile, Reports.
 - **Section bar:** six areas that follow the posting's thirteen responsibilities in its own order. Each menu lists the responsibilities first, then the related sections in other views.
@@ -34,6 +38,11 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 3.0 · December 21, 2026
+- One-screen brief replaces the long overview; area, campaign and research details moved into popups.
+- New research, cited: eleven documented results (what has worked, with the step at Harvard), eleven methods ranked by evidence, and international prospects (where they are, how peers organize, rules by region, Section 117 and sanctions, and where it sits in the plan).
+- Sources and in-page jumps now open as popups; end pages no longer jump to the next section.
 
 ## Version 2.2 · December 21, 2026
 - The portfolio works as one decision tool: weighted prioritization with five decisions, dependencies that cascade, monthly capacity options, fiscal-year reconciliation and an honest budget variance.
