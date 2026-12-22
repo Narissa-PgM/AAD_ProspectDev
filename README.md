@@ -6,8 +6,11 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `career-profile.html` · the experience behind it
 
 ## The first screen
-- **One-screen brief:** a one-sentence conclusion, four headline numbers, six tiles in the posting's own areas and order, four research tiles (what has worked, methods ranked, international prospects, peers and how they restructured) four tiles for the automation and AI plan, the 96 scenarios, the RACI and the year wheel, and the dated decisions for the AVP.
-- **Popups hold the details.** Every tile, number, source and in-page step opens in place. A popup opened from a popup has a Back button. Sources open as popups with what they say, the kind of evidence and the date, never as outside links. Only the menus, the Start here row, the Full index and the pager move between sections.
+- **One decision:** "Is the prospect pipeline ready to support the next campaign?" Three bars show the simulated odds today, the modeled odds with the proposed projects, and the 70% review threshold, next to the recommendation and one button, "Explore the campaign decision".
+- **Four numbers:** cleared $5M+ prospects with no gift officer, the coverage gap at 3:1, research on time and School agreements at risk, with a note that the first two count different groups.
+- **Three exhibits:** (1) Campaign readiness, with a work-package simulation, simulation noise, assumption range and sensitivity, (2) One Harvard prospect development, with shared prospects by School, a double-counting check, governance and donor trust, (3) Portfolio and resource allocation, an operating map of four programs and every project with Benefits, Capacity, Risk and Milestones lenses and the trade-offs.
+- **More from this sample:** one button opens the six areas, research, peers, RACI, the year wheel, the automation and AI plan, the 96 scenarios and the dated decisions. Menus and the Full index reach everything too.
+- **Popups hold the details.** Every tile, number, source and in-page step opens in place. A popup opened from a popup has a Back button. Sources open as popups with what they say, the kind of evidence and the date, never as outside links.
 
 ## How it is organized
 - **Start here row:** Leadership view (the AVP, and the landing page), This role, Gift officer view, Team view, Prospect profile, Reports.
@@ -20,12 +23,12 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - **Section menus:** each lists the posting's job responsibilities, then the working sections whose home is that area. Every section appears in exactly one menu, with no numbers. Each section carries a short breadcrumb (view › area).
 
 ## What is real and what is not
-Every prospect, School, gift officer and figure is **synthetic**, generated from a fixed seed, so every reader sees the same numbers. Schools are lettered, not named. Published facts link to their sources (44 sources: Harvard's own postings, Gazette, Crimson, Harvard Magazine and financial reports, Apra, CASE, PMI, peer universities and labeled vendor surveys) and were checked December 21, 2026. Items no public source confirms (who holds the UDAS AVP role, team size, Harvard's clearance policy) are left out on purpose. It is a proposal, not an approved plan, and holds no real donor data.
+Every prospect, School, gift officer and figure is **synthetic**, generated from a fixed seed, so every reader sees the same numbers. Schools are lettered, not named. Published facts open their sources in popups (136 sources: Harvard's own postings, Gazette, Crimson, Harvard Magazine and financial reports, Apra, CASE, PMI, peer universities and labeled vendor surveys) and were checked December 21 and 22, 2026. Items no public source confirms (who holds the UDAS AVP role, team size, Harvard's clearance policy) are left out on purpose. It is a proposal, not an approved plan, and holds no real donor data.
 
 ## Methods
-- **Predictive model:** logistic regression on ten giving and engagement signals, trained on 70% of 6,000 synthetic records and tested on the other 30%. Reported as AUC and decile lift. No age, gender, race or zip code.
+- **Predictive model:** logistic regression on ten giving and engagement signals, trained on 70% of 6,000 synthetic records and tested on the other 30%. Reported as AUC (ranking strength, not accuracy) and decile lift. No age, gender, race or zip code.
 - **Capacity:** one definition for every count, chart and list ($5M and up, $1M and up, $250K and up, $100K and up).
-- **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 400 simulated five-year campaigns, with common random numbers so a change to one group of prospects shows its own effect, and held prospects excluded; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
+- **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 2,000 simulated five-year campaigns (the estimate settles by 1,000 runs; simulation noise about ±2 pp), with common random numbers so a change to one group of prospects shows its own effect, and held prospects excluded; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
 - **Service:** six research request types with standards in business days (weekends and an illustrative University holiday calendar skipped); completed on-time and open overdue reported separately; six-check release gate.
 - **School agreements:** hours logged against each fee-based agreement, contract value at an illustrative hourly rate, pace to June 30, exhaustion date, unfunded service and the decision due.
 - **Portfolio, programs and projects:** four programs, fifteen change projects and one ongoing workstream (PJ7, quarterly portfolio reviews). Under Schools and resources, with a shortcut from Direction and team.
@@ -38,6 +41,12 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 4.0 · December 22, 2026
+- Rebuilt the first screen around one decision, with readiness bars, the recommendation, four numbers and three exhibits. Everything else moved one click away into "More from this sample", the menus and the Full index. Dropped the fiscal-year countdown.
+- Corrected terms. AUC is ranking strength, not accuracy. The 52% to 66% change is modeled, a scenario estimate and not realized impact. The 70% line is an illustrative review threshold, not Harvard policy and not enough on its own. 261 and 567 are named as different groups. Automation hours are shown as estimated gross and net after checking, with verified net only from the Phase 0 baseline.
+- 2,000 simulated campaigns instead of 400, with a convergence check, simulation noise kept apart from assumption range, and a sensitivity chart. At 2,000 runs the strong-market case is 69.5%, just under the threshold, so it no longer reads as ready.
+- Added peer evidence: Caltech's Prospect Parking Lots (CASE 2025 Gold), the University of Cincinnati's PAM and DWIGHT (CASE 2021 Grand Gold), Ohio State's campaign planning pyramid (CASE 2019 Platinum), and the 2023 randomized trial of about 500,000 new donors that found thank-you calls did not raise retention.
 
 ## Version 3.4 · December 21, 2026
 - 96 scenarios: twelve common prospect development issues across four seasons of Harvard's fiscal year, each for one prospect and for a whole portfolio or School, scored likelihood times impact. Each opens its early sign and threshold, prevention, steps if it happens, standard procedure, who does what, a ready message and the same issue across the year. On the first screen and as a Team view section.
