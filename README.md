@@ -6,7 +6,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `career-profile.html` · the experience behind it
 
 ## The first screen
-- **One-screen brief:** a one-sentence conclusion, four headline numbers, six tiles in the posting's own areas and order, three research tiles (what has worked, methods ranked, international prospects) and the dated decisions for the AVP.
+- **One-screen brief:** a one-sentence conclusion, four headline numbers, six tiles in the posting's own areas and order, four research tiles (what has worked, methods ranked, international prospects, peers and how they restructured) and the dated decisions for the AVP.
 - **Popups hold the details.** Every tile, number, source and in-page step opens in place. A popup opened from a popup has a Back button. Sources open as popups with what they say, the kind of evidence and the date, never as outside links. Only the menus, the Start here row, the Full index and the pager move between sections.
 
 ## How it is organized
@@ -38,6 +38,9 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 3.1 · December 21, 2026
+- New research tile, Peers and how they restructured: where twelve peers place prospect development and analytics, five restructurings and what they showed, the governance that makes a federated model work, and the recommendation for Harvard. The structure options section and three end pages now cite it.
 
 ## Version 3.0 · December 21, 2026
 - One-screen brief replaces the long overview; area, campaign and research details moved into popups.
