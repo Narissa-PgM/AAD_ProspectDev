@@ -42,6 +42,12 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
 
+## Version 4.5 · December 24, 2026
+- **Decision first on every prospect profile.** A header above every tab shows the record, the relationship type and owner, the review grade, and four facts: estimated gift capacity, indicative gift conversation, propensity model ranking and readiness. Below them are the recommended next action with its owner and due date, a "Coordination required" flag for prospects shared by two Schools, and the relationship journey (Identify, Qualify, Cultivate, Solicit, Steward). Hold notices stay at the top.
+- **Proposed VERITAS Prospect Intelligence Framework**, labeled as my own approach, not an official Harvard method, and made donor-centered: Values and Vision, Engagement and Relationships, Readiness and Results, Investment Potential, Truth and Trust, Action and Accountability, Stewardship and Sustainability. Capacity, indicative range and confirmed commitment are kept apart. Truth and Trust runs through every part: each carries its source, verified date and confidence.
+- **Depth follows the stage.** Identification, Qualification, Cultivation, Solicitation, Stewardship and Re-engagement each lead with three parts; the other four stay one click away. This keeps research and personal information to what the next decision needs, in line with Apra's ethics principles.
+- **Four frameworks, four jobs:** One Harvard for coordination across Schools, VERITAS for understanding the prospect and recommending the action, SMARTER for execution and measures, and Impact Circle for impact and lasting engagement.
+
 ## Version 4.4 · December 23, 2026
 - From a final review of the page, kept on top of version 4.3, so the 38 sample reports and the distinct source labels stay.
 - **Dates agree.** The analytics structure is decided by Day 75 (March 19), after the options paper, not "in January". Service standards go live by Day 60 (March 4). The first-90-days plan shows an illustrative start (January 4, 2027) with each Day number dated. Fixed School and fiscal deadlines stay on their own dates.

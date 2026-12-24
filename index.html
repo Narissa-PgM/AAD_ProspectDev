@@ -468,6 +468,28 @@ table.rpt th{width:12%;background:#f3f5f8;color:var(--navy)}
 @media(max-width:520px){.modal header{padding:10px;align-items:flex-start}.modal header span{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}.modal .mb{padding:10px}.mask{padding:2vh 8px}.b4{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 46px;gap:5px}.b4l{overflow-wrap:anywhere}.kgrid>*,.n4>*{overflow-wrap:anywhere}}
 @media print{body.modal-open43> :not(#mask){display:none!important}body.modal-open43 #mask{position:static!important;display:block!important;padding:0;overflow:visible!important;background:transparent!important}body.modal-open43 .modal{max-width:none!important;border:none;box-shadow:none}body.modal-open43 .modal .mb{max-height:none!important;overflow:visible!important}body.modal-open43 .modal header span{display:none!important}body.modal-open43{overflow:visible!important}section.sec{break-inside:auto}.tw{overflow:visible!important}a{overflow-wrap:anywhere}details[open]{break-inside:auto}}
 
+/* v4.5 decision header and VERITAS brief */
+.dh5g{display:block;margin-top:4px;font-size:.88rem;color:#5c6578}
+.dh5{display:grid;grid-template-columns:1.1fr 2fr;gap:12px;background:#fff;border:1px solid #dfe3ea;border-top:5px solid var(--navy);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.dh5t small{display:block;color:var(--crim);font-variant:small-caps;letter-spacing:.03em}.dh5t b{display:block;font-size:1.6rem;color:var(--navy)}.dh5t span{color:#2b3445}
+.dh5k{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.dh5k div{background:#f3f5f8;border-radius:8px;padding:8px 10px}.dh5k small{display:block;color:#5c6578;font-size:.8rem}.dh5k b{color:var(--navy);font-size:1.15rem}
+.dh5a{grid-column:1/-1;background:#f7efe1;border-left:5px solid var(--gold);border-radius:8px;padding:9px 12px;display:flex;flex-direction:column;gap:3px}.dh5a.co{border-left-color:#b07010}
+.dh5a small{color:#5c6578;font-variant:small-caps}.dh5a>b{color:#13243b;font-size:1.05rem}.dh5a .st{align-self:flex-start}
+.jr5{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);list-style:none;margin:0;padding:0;counter-reset:j}
+.jr5 li{position:relative;text-align:center;font-size:.86rem;color:#5c6578;padding-top:20px}
+.jr5 li:before{content:"";position:absolute;top:5px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;border:2px solid #c5cfdc;z-index:1}
+.jr5 li:after{content:"";position:absolute;top:11px;left:-50%;width:100%;height:2px;background:#c5cfdc}.jr5 li:first-child:after{display:none}
+.jr5 li.done:before{background:var(--navy);border-color:var(--navy)}.jr5 li.done:after,.jr5 li.now:after{background:var(--navy)}
+.jr5 li.now{color:var(--navy);font-weight:700}.jr5 li.now:before{background:var(--gold);border-color:var(--navy);width:16px;height:16px;margin-left:-8px;top:3px}
+.vh5{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.vh5 h3{margin:0}
+.vr5{display:grid;grid-template-columns:40px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid #eef1f5}
+.vl5{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:#e8edf3;color:var(--navy);font-weight:700;font-size:1.1rem}
+.vr5.em .vl5{background:var(--crim);color:#fff}.vr5 b{color:var(--navy)}.vr5 p{margin:2px 0 3px}.vt5{color:#5c6578}
+.vdot{color:var(--crim);font-size:1.1rem}.vdim{color:#c5cfdc}
+.fw5{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.fw5 div{background:#fff;border:1px solid #dfe3ea;border-top:4px solid var(--navy);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.fw5 div:nth-child(2){border-top-color:var(--crim)}.fw5 div:nth-child(3){border-top-color:#1f6f78}.fw5 div:nth-child(4){border-top-color:#8a6410}
+.fw5 small{font-weight:700;color:var(--crim)}.fw5 b{color:var(--navy);font-size:1.05rem}.fwj{font-weight:700;color:#2b3445}.fw5 span{font-size:.88rem}
+@media (max-width:900px){.dh5{grid-template-columns:1fr}.dh5k{grid-template-columns:1fr 1fr}.fw5{grid-template-columns:1fr 1fr}.jr5 li{font-size:.74rem}}
 </style>
 </head>
 <body>
@@ -799,7 +821,7 @@ document.addEventListener('mouseover',e=>{const tg=e.target.closest&&e.target.cl
 document.addEventListener('focusin',e=>{if(e.target.matches&&e.target.matches('.tag'))showTip(e.target)});
 let WIRE=[];function wireAfter(){WIRE.forEach(f=>{try{f()}catch(err){console.error(err)}})}
 function boot(){$('#asrole').innerHTML=ROLES.map(r=>`<option value="${r[0]}"${r[0]==ROLE?' selected':''}>${esc(r[1])}</option>`).join('');$('#asrole').onchange=e=>{ROLE=e.target.value;render();toast('Viewing as '+ROLES.find(r=>r[0]==ROLE)[1]+'. '+ROLES.find(r=>r[0]==ROLE)[2]+'.')};
- const days=Math.round((FYEND-TODAY)/864e5);$('#due').textContent=`Harvard FY27 ends June 30`;$('#due').title='Harvard’s fiscal year 2027 (July 1, 2026 to June 30, 2027)';$('#pgver').textContent='Page version 4.4 · December 23, 2026';
+ const days=Math.round((FYEND-TODAY)/864e5);$('#due').textContent=`Harvard FY27 ends June 30`;$('#due').title='Harvard’s fiscal year 2027 (July 1, 2026 to June 30, 2027)';$('#pgver').textContent='Page version 4.5 · December 24, 2026';
  $('#pgprev').onclick=()=>step(-1);$('#pgnext').onclick=()=>step(1);
  const h=decodeURIComponent(location.hash.slice(1));if(h){const [v,s]=h.split(':');if(VIEWS.find(x=>x.id==v))CUR=v;render();if(s)setTimeout(()=>go(CUR,s),50)}else render()}
 
@@ -3131,6 +3153,58 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-export-lif
 document.addEventListener('keydown',e=>{if(e.key!=='Tab'||!$('#mask').classList.contains('on'))return;const items=$$('#mask button,#mask a[href],#mask input,#mask select,#mask textarea,#mask summary,#mask [tabindex="0"]').filter(x=>!x.disabled&&x.getClientRects().length);if(!items.length)return;const first=items[0],last=items[items.length-1];if(e.shiftKey&&(document.activeElement===first||!$('#mask').contains(document.activeElement))){e.preventDefault();last.focus()}else if(!e.shiftKey&&(document.activeElement===last||!$('#mask').contains(document.activeElement))){e.preventDefault();first.focus()}});/* a table that scrolls sideways can be reached and scrolled with the keyboard */
 const _pop44=pop;pop=function(k,back){_pop44(k,back);requestAnimationFrame(()=>document.querySelectorAll('#mb .tw').forEach(t=>{if(t.scrollWidth>t.clientWidth+1&&!t.hasAttribute('tabindex')){t.tabIndex=0;t.setAttribute('role','region');t.setAttribute('aria-label','Table, scroll sideways')}}))};
 document.addEventListener('change',e=>{if(e.target.id==='lifeAge')requestAnimationFrame(()=>document.querySelectorAll('#mb .tw').forEach(t=>{if(t.scrollWidth>t.clientWidth+1&&!t.hasAttribute('tabindex')){t.tabIndex=0;t.setAttribute('role','region');t.setAttribute('aria-label','Table, scroll sideways')}}))});
+
+/* ============ v4.5: decision intelligence first, then the proposed VERITAS prospect intelligence brief, with depth set by the stage ============ */
+const VQ2=[['V','Values and Vision','What does this person care about, and where does it meet a Harvard priority?'],['E','Engagement and Relationships','What ties them to Harvard, and how strong are those ties?'],['R','Readiness and Results','Where are they in the relationship, and what has their giving achieved?'],['I','Investment Potential','What could they give, toward what, and when? (capacity, indicative range, commitment kept apart)'],['T','Truth and Trust','How sure are we, how fresh is it, and what are their privacy and contact wishes?'],['A','Action and Accountability','What is the next meaningful step, who owns it, and by when?'],['S','Stewardship and Sustainability','How will they experience their giving over the long term?']];
+const VEMPH={Identification:['V','I','T'],Qualification:['E','R','T'],Cultivation:['V','E','A'],Solicitation:['R','I','A'],Stewardship:['R','T','S'],'Re-engagement':['E','R','A']};
+const JOURNEY=[['ID','Identify'],['QU','Qualify'],['CU','Cultivate'],['SO','Solicit'],['ST','Steward']];
+const NX5={ID:'Qualify: first visit or call',QU:'Write a cultivation plan',CU:'Next cultivation step with a School partner',SO:'Decision on the proposal',ST:'Report on the gift’s impact'};
+const stageOf=p=>p.last!=null&&p.last>730&&p.stg!='ID'?'Re-engagement':{ID:'Identification',QU:'Qualification',CU:'Cultivation',SO:'Solicitation',ST:'Stewardship'}[p.stg]||'Identification';
+/* the written sample: donor-centered, with source, date and confidence on every part */
+const PB2={V:'Early childhood development and public health research, the two causes her family foundation has funded for a decade. Both are named priorities at the two Schools she is tied to, so one cross-School fund could serve what she cares about.',
+ E:'School C graduate, School A parent, reunion volunteer since 2019. Annual gifts every year since 2011. Strongest tie: the public health faculty lead she met at her 2024 reunion. Two gift officers know her; neither relationship is primary yet.',
+ R:'Cultivation. Her 2022 pledge of $250,000, paid in full, funded two research assistants; the faculty report on their work is ready and she has not seen it. Ready for a substantive conversation, not yet for an ask.',
+ I:'Estimated capacity $1M to $5M (screening, researcher-reviewed). Indicative gift conversation $1M to $3M in spring. Confirmed commitment: none open. Interest: a cross-School fund for early childhood and public health research.',
+ T:'Giving reconciled with gift records Dec 15. Capacity reviewed by Researcher 3 and checked by Researcher 5. Foundation figures from public filings for 2023 and 2024. Prefers short written updates; no phone calls before 10 a.m.',
+ A:'Gift officer 03 owns the relationship and the visit. School A’s gift officer joins the clearance meeting, and School C’s faculty lead brings the report. The researcher updates this brief within two days of the visit.',
+ S:'Thanks within three days of the visit. A faculty update in March. Recognition: prefers her name listed, no event. The long-term plan is a relationship with both Schools through one coordinated contact.'};
+const PB2T={V:['Foundation filings, visit notes','Dec 15, 2026','High'],E:['CRM, reunion records','Dec 15, 2026','High'],R:['Gift records, faculty report','Dec 15, 2026','High'],I:['Screening, researcher review','Dec 12, 2026','Medium'],T:['Release gate','Dec 19, 2026','High'],A:['Portfolio plan','Dec 18, 2026','High'],S:['Contact preferences','Nov 4, 2026','Medium']};
+function brief2(p){if(p.feat)return {b:PB2,t:PB2T};const c=contrib(p).slice(0,3).map(x=>x[0].toLowerCase()).join(', '),nx=movesOf(p).slice(-1)[0];
+ return {b:{V:`Interests not yet confirmed; ${p.fac?'faculty contact suggests an academic interest':'start from what the next conversation reveals'}. Ties to ${schK(p.sc)}${p.sc2?' and '+schK(p.sc2):''}.`,
+  E:`${p.ct}; ${p.yrs} years of giving; ${p.ev} events in five years${p.vol?'; volunteer':''}${p.reun?'; reunion year':''}. Last contact ${p.last!=null?p.last+' days ago':'not recorded'}.`,
+  R:`${stageOf(p)}. ${p.yrs>0?'Past gifts are on the giving record; the School partner holds the latest impact report.':'No past gifts on record.'}`,
+  I:`Estimated capacity ${TIERS[p.tier][1]}. Indicative conversation: ${p.stg=='SO'&&p.ask?M(p.ask):'not set until qualification and a plan'}. Confirmed commitment: ${p.stg=='ST'?'see the gift record':'none'}.`,
+  T:`Capacity from the last screening; model band ${Math.ceil(p.dec/2)} (top reasons: ${c}). Synthetic record.`,
+  A:`${goK(p.go)} owns the relationship${p.multi?'; the second School’s officer agrees the plan at clearance':''}. The researcher updates this brief after the next contact.`,
+  S:p.yrs>0?'Thank within two business days; impact report each year; record recognition preferences.':'Begin stewardship after the first gift; ask about recognition preferences then.'},
+  t:Object.fromEntries('VERITAS'.split('').map(k=>[k,[k=='I'||k=='T'?'Screening, model':'CRM fields','Generated','Medium']]))}}
+function decHead(p){const sg=stageOf(p),ji=JOURNEY.findIndex(j=>j[0]==p.stg),nx=movesOf(p).slice(-1)[0],feat=p.feat;
+ const act=feat?'Coordinate the two School relationships before the January 12 visit. Share the previous gift’s impact report; no solicitation at this visit.':(stageOf(p)=='Re-engagement'?'Re-engage: a personal note or call before any request':NX5[p.stg]||nx[1])+'.';
+ const due=feat?'Clearance due Jan 8':p.multi?'Clearance before the next contact':'Due within 30 days';
+ const ind=feat?'$1M–$3M':p.stg=='SO'&&p.ask?M(p.ask):'Not set yet';
+ return `${p.gr=='H'?`<div class="lock" role="note"><b>⏸ On hold for review.</b> Due diligence or a gift policy review is open on ${p.id}. No outreach, travel or assignment until it closes. Owner: due diligence lead with Gift Policy.</div>`:''}<div class="dh5"><div class="dh5t"><small>Prospect intelligence · synthetic record</small><b>${p.id}</b><span>${p.multi?'Cross-School philanthropic opportunity':schK(p.sc)+' relationship'} · ${esc(goK(p.go))}</span><span class="dh5g">review grade ${gChip(p.gr)}</span></div>
+ <div class="dh5k">${[['Estimated gift capacity',TIERS[p.tier][1]],['Indicative gift conversation',ind],['Propensity model ranking',`Top ${p.dec*10}%`],['Readiness',sg]].map(x=>`<div><small>${x[0]}</small><b>${esc(x[1])}</b></div>`).join('')}</div>
+ <div class="dh5a${p.multi?' co':''}">${p.multi?'<span class="st watch">Coordination required</span>':''}<small>Recommended next action</small><b>${esc(act)}</b><span>Owner <b>${esc(goK(p.go))}</b> · <b>${esc(due)}</b></span></div>
+ <ol class="jr5" aria-label="Relationship journey">${JOURNEY.map((j,i)=>`<li class="${i<ji?'done':i==ji?'now':''}"${i==ji?' aria-current="step"':''}>${j[1]}</li>`).join('')}</ol></div>`}
+function vrow(p,k,B,emph){const q=VQ2.find(v=>v[0]==k),t=B.t[k];return `<div class="vr5${emph?' em':''}"><span class="vl5">${k}</span><div><b>${q[1]}</b><p>${esc(B.b[k])}</p><small class="vt5">Source: ${esc(t[0])} · verified ${esc(t[1])} · confidence <b>${t[2]}</b></small></div></div>`}
+function veritasHtml(p){const B=brief2(p),sg=stageOf(p),E=VEMPH[sg],rest=VQ2.map(v=>v[0]).filter(k=>!E.includes(k));
+ return `<div class="card"><div class="vh5"><h3>Proposed VERITAS Prospect Intelligence Framework</h3><span class="tag pro" tabindex="0">My proposal, not an official Harvard method</span></div>
+ <p class="sub">At <b>${sg}</b>, the brief leads with ${E.map(k=>VQ2.find(v=>v[0]==k)[1]).join(', ')}. The other parts stay one click away. ${src('apraEth')}</p>
+ ${E.map(k=>vrow(p,k,B,1)).join('')}
+ <details class="more ev"><summary>The other four parts</summary>${rest.map(k=>vrow(p,k,B,0)).join('')}</details>
+ <div class="more4" style="margin-top:8px"><button type="button" class="mo4" data-pop="vstage:">How the brief changes by stage</button><button type="button" class="mo4" data-pop="vfit:">How VERITAS fits with One Harvard, SMARTER and Impact Circle</button></div>
+ <p class="note">${T.syn} ${p.feat?'Fictional prospect; released through the release gate on December 19.':'Generated from this record’s fields for the demonstration; a researcher would write and release the real brief.'} Truth and Trust runs through every part: each carries its source, date and confidence.</p></div>`}
+POP.vstage=()=>({t:'How the brief changes by stage',h:`<p class="sub">Not every prospect needs a seven-part briefing. Research goes where the next decision needs it, and personal information is limited to what fundraising needs. ${src('apraEth')}</p><div class="tw"><table><thead><tr><th>Stage</th>${VQ2.map(v=>`<th class="n" title="${esc(v[1])}">${v[0]}</th>`).join('')}<th>Lead with</th></tr></thead><tbody>${Object.entries(VEMPH).map(([s,E])=>`<tr><td><b>${s}</b></td>${VQ2.map(v=>`<td class="n">${E.includes(v[0])?'<span class="vdot" aria-label="emphasis">●</span>':'<span class="vdim">·</span>'}</td>`).join('')}<td>${E.map(k=>VQ2.find(v=>v[0]==k)[1]).join(', ')}</td></tr>`).join('')}</tbody></table></div>
+ <div class="terms4" style="margin-top:10px">${VQ2.map(v=>`<div><b>${v[0]} · ${v[1]}</b><span>${esc(v[2])}</span></div>`).join('')}</div><p class="note">${T.pro} Re-engagement applies when an assigned prospect has had no contact for two years.</p>`});
+POP.vfit=()=>({t:'Four frameworks, four jobs',h:`<div class="fw5">${[['One Harvard','Institutional alignment','Schools own their relationships and data; shared definitions and one clearance rule coordinate them.'],['VERITAS','Understand the prospect, recommend the action','The decision header and the stage-based brief on each profile.'],['SMARTER','Manage execution, measure outcomes','Goals, owners, dates and measures for the plans and projects.'],['Impact Circle','Turn support into impact and lasting engagement','Impact reporting, stewardship and renewal after the gift.']].map((x,i)=>`<div><small>${i+1}</small><b>${x[0]}</b><span class="fwj">${x[1]}</span><span>${x[2]}</span></div>`).join('')}</div><p class="note">${T.pro} Each framework has one job, so none repeats another.</p>`});
+/* the profile: decision header above every tab, the brief inside the Summary tab */
+const _pt45=ptabHtml;ptabHtml=function(){const p=pById(PSEL);if(!p)return '';if(!canSee(p))return _pt45();
+ const html=PTAB=='sum'?decHead(p)+veritasHtml(p):_pt45();
+ return PTAB=='sum'?html:html.replace(/<div class="phead">[\s\S]*?<\/div>(<div class="lock" role="note"><b>⏸ On hold[\s\S]*?<\/div>)?/,()=>decHead(p))};
+/* wording elsewhere */
+{const s=PV.secs[0];s.keys.sm[1]='Decision first; brief depth follows the stage';s.keys.sw[2][1]='Proposed VERITAS brief, by stage';s.keys.sw[1][1]='Briefs vary in depth and shape';}
+const _pvo45=PV.open;PV.open=()=>_pvo45().replace('Every prospect number on this page opens its own synthetic record here','Each record opens with the decision: capacity, readiness, owner and the next action. Every prospect number on this page opens its own synthetic record here');
+idxEntries=(f=>function(){const E=f();E.push({cat:'plan',t:'Proposed VERITAS Prospect Intelligence Framework',s:'values, engagement, readiness, investment potential, truth and trust, action, stewardship; depth by stage',w:'Prospect profile',pop:'vstage:'},{cat:'plan',t:'Four frameworks, four jobs',s:'One Harvard, VERITAS, SMARTER, Impact Circle',w:'Prospect profile',pop:'vfit:'});return E})(idxEntries);
 
 /* ============ start ============ */
 VIEWS.forEach(v=>v.secs.forEach(s=>{if(s.keys&&!KEYS[s.id])KEYS[s.id]=Object.assign({val:VALUES.map(()=>'Applied in how the work is planned, reviewed and shared.'),sw:[[],[],[],[]]},s.keys)}));
