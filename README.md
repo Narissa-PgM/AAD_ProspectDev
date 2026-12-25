@@ -27,7 +27,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 Every prospect, School, gift officer and figure is **synthetic**, generated from a fixed seed, so every reader sees the same numbers. Schools are lettered, not named. Published facts open their sources in popups (136 sources: Harvard's own postings, Gazette, Crimson, Harvard Magazine and financial reports, Apra, CASE, PMI, peer universities and labeled vendor surveys) and were checked December 21 and 22, 2026. Items no public source confirms (who holds the UDAS AVP role, team size, Harvard's clearance policy) are left out on purpose. It is a proposal, not an approved plan, and holds no real donor data.
 
 ## Methods
-- **Predictive model:** logistic regression on ten giving and engagement signals, trained on 70% of 6,000 synthetic records and tested on the other 30%. Reported as AUC (ranking strength, not accuracy), decile lift, Brier score and calibration by decile. No age, gender, race or zip code.
+- **Predictive model:** logistic regression on ten giving and engagement signals, trained on 4,201 of 6,001 synthetic records and tested on the other 1,800 (6,000 generated records plus the featured record, P-20614). Reported as AUC (ranking strength, not accuracy), decile lift, Brier score and calibration by decile. No age, gender, race or zip code.
 - **Capacity:** one definition for every count, chart and list ($5M and up, $1M and up, $250K and up, $100K and up).
 - **Campaign feasibility:** the goal is an adjustable input (default $1.6B, illustrative). The gift range chart, prospects needed, readiness checklist and the odds recalculate together. 2,000 simulated five-year campaigns (the estimate settles by 1,000 runs; simulation noise about ±2 pp), with common random numbers so a change to one group of prospects shows its own effect, and held prospects excluded; the three-year model score is scaled for the horizon and by pipeline stage, and the page says it would need calibration on past campaigns before real use.
 - **Service:** six research request types with standards in business days (weekends and an illustrative University holiday calendar skipped); completed on-time and open overdue reported separately; six-check release gate.
@@ -42,6 +42,19 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 5.1 · December 24, 2026
+Integration, consistency and use by a busy reader. No new sections or menus.
+- **One selected record.** Changing the record in the conversation, the sample list, the gallery or the number box now moves the heading, decision, tabs, brief and conversation together. The Team view shares the same record.
+- **Recommendations follow the record.** After an import or a change on the page, the next action, VERITAS brief, open questions and action plan are rebuilt from the updated record. A clearance or proposal step closes when the record settles it, and the next step moves up. The earlier wording stays in the audit trail and under "Earlier note, kept as history". The import result shows each recommendation before and after. Undo restores everything.
+- **An AI draft never posts itself.** The steps are generate, review and edit, confirm and post, audit. A chosen draft goes to the editor, below anything already typed. The posted message says whether it was edited.
+- **Two clocks, kept apart.** Scenario history ends at the page date, December 21, 2026. Messages and changes made in a visit carry the reader's own date, time and time zone, and never count toward turnaround.
+- **Decision first on the profile.** Record, owner, stage and clearance, then the next action and date, then capacity, propensity, evidence and review priority, all on the first screen. Tabs, timeline, relationship map and the brief follow. The eight samples are in an expandable gallery and in a list beside the question.
+- **Plain section lines.** The collapsed "Approach" lines now state each section's management decision. Shared prospects are shown as shared, assigned, unassigned and coverage (977, 411, 566, 42.1%).
+- **Assigning an owner no longer settles clearance** on a prospect shared by two Schools. Clearance is a separate, recorded decision.
+- **Review grade C is now "Evidence review"**, so it is not mistaken for the Qualification stage.
+- **Six new live checks (31 in all):** one record across the profile, wording that matches the record, narratives after a change (nine kinds of change tried and put back), session messages outside turnaround, drafts that wait for a person, and section lines in words.
+- **Printing** keeps cards whole, puts charts side by side and leaves out controls.
 
 ## Version 5.0 · December 24, 2026
 - **Eight written sample records**, one for each point in the relationship: new identification, qualification, cross-School cultivation, international cultivation, solicitation, foundation stewardship, re-engagement and on hold. Each has its own evidence, moves, contacts, relationships, team conversation and audit trail. The other records use the same structure, generated and marked unconfirmed.
