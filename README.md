@@ -12,7 +12,7 @@ Built for a reader with two minutes, and for one who wants to click. Both pages 
 - **Headline:** the decision first (wait to announce the $1.6B goal), then the three steps that lift the odds from 52% to 66% by June 30, and the largest goal that passes the 70% line ($1.55B with the steps, $1.45B today). A chart shows every goal from $1.2B to $2.0B.
 - **Timeline:** every date is illustrative. Day 1 is January 4, 2027.
 - **Every number, block, person and place opens its cases.** A case list shows who is current (has a gift officer), future (no gift officer yet) or on hold. It can be searched, sorted, downloaded and acted on: assign, record the lead School, or ask for a brief.
-- **Scores show their arithmetic.** A chance of a gift is ten signals times their weights, with a curve, a range and a try-it. A review priority is six parts out of 100, with what would raise it. The campaign odds show their four steps and all 2,000 simulated totals.
+- **Scores show their arithmetic.** A chance of a gift is ten signals times their weights, with a curve, a range and a try-it. A review priority is six parts out of 100: each part shows what the record holds, the points earned and the rule behind them. The weights are a starting proposal, and the page says so. The campaign odds show their four steps and all 2,000 simulated totals.
 - **Map:** world, continents, countries and U.S. states, with current and future counts, today or after the plan. Places outside the United States show what to check first.
 - **Six pictures, one for each area of the posting,** each with a next step, who, when and a measure. Tasks can be ticked, options chosen, and an AI draft edited and released only after a person checks it.
 - **Signals to decide on:** seven synthetic facts from news, events and colleagues. Each shows its evidence, the question to ask first and what a yes would change (rating, chance, campaign odds). Confirm, look further, hold or set a reminder. One post about a family matter is kept out on purpose.
@@ -61,6 +61,11 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.4 · December 25, 2026
+- Correction: bars in the review priority were drawn against the largest part (28 points), so 10 of 10 filled about a third. Every bar now fills against its own maximum: 10 of 10 is a full bar.
+- The review priority shows, for each part, what the record holds and how the points are earned, plus where the scale comes from and how steady it is. A low number on a strong prospect says so: it is about the record, not the person.
+- The same check was made on every bar on both pages. Bars that only compare groups no longer sit in a grey track, and charts that can pass 100% mark the 100% line.
 
 ## Version 6.3 · December 25, 2026
 - **My steps** rewritten in plain words on both pages: it starts with three steps to take, and each step says what was done, what happens next, who does it and by when.
