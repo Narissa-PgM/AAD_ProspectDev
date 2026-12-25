@@ -2,14 +2,15 @@
 
 For the **Executive Director of Prospect Development**, Harvard Alumni Affairs and Development (UDAS), requisition **004544SR**.
 
-- `index.html` · **the visual brief**, the page to open first: one answer, four measures, six pictures, six next steps
+- `index.html` · **the visual brief**, the page to open first: one decision, three steps, four named measures (assignment, coverage, speed, School service) and one picture for each of the six areas of the role
 - `details.html` · the full details: 38 sections, every exhibit, record, report and source
 - `career-profile.html` · the experience behind it
 - `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
 
 ## The visual brief (`index.html`)
 Built for a reader with two minutes, and for one who wants to click. Both pages hold the same 6,001 synthetic records, so every count agrees.
-- **Headline:** the $1.6B campaign decision, today's odds and the 90-day plan. The path under it shows when each lift lands: 52% today, 58% by Day 90, 66% by June 30 when the screening is finished.
+- **Headline:** the decision first (wait to announce the $1.6B goal), then the three steps that lift the odds from 52% to 66% by June 30, and the largest goal that passes the 70% line ($1.55B with the steps, $1.45B today). A chart shows every goal from $1.2B to $2.0B.
+- **Timeline:** every date is illustrative. Day 1 is January 4, 2027.
 - **Every number, block, person and place opens its cases.** A case list shows who is current (has a gift officer), future (no gift officer yet) or on hold. It can be searched, sorted, downloaded and acted on: assign, record the lead School, or ask for a brief.
 - **Scores show their arithmetic.** A chance of a gift is ten signals times their weights, with a curve, a range and a try-it. A review priority is six parts out of 100, with what would raise it. The campaign odds show their four steps and all 2,000 simulated totals.
 - **Map:** world, continents, countries and U.S. states, with current and future counts, today or after the plan. Places outside the United States show what to check first.
@@ -18,7 +19,7 @@ Built for a reader with two minutes, and for one who wants to click. Both pages 
 - **Who should lead a shared prospect:** a suggested route, the points behind it for both Schools, and a short message to edit and copy. The points open the conversation, and two directors agree the lead.
 - **What could stop the plan:** six risks, each measured in campaign odds by the same simulation. The reader sets how likely each one is, and the order moves.
 - **Gates before a public goal:** six measures with what closes each one, and three that only campaign leadership can answer.
-- **My steps:** everything done in the visit, with undo, copy and download. Assignments show their effect on the odds. Nothing is sent or stored.
+- **My steps:** opens on the three steps, each with what it adds, who does it, by when and one button. Everything else done in the visit reads the same way: done, what happens next, who, by when, undo. It can be copied as a numbered message or downloaded. Nothing is sent or stored.
 - **Links shared before December 25, 2026** (for example `#lead:l2`) open the same section in `details.html`. `details.html#prof:p1:P-26806` opens one record.
 - To rebuild: `node src/map/build_shapes.mjs <folder with the map packages>` (only if the shapes change), `python3 src/build.py`, `python3 src/brief/data.py`, then `python3 src/brief/build_brief.py`.
 
@@ -60,6 +61,15 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.3 · December 25, 2026
+- **My steps** rewritten in plain words on both pages: it starts with three steps to take, and each step says what was done, what happens next, who does it and by when.
+- **Opening** leads with the decision, names the three steps, and puts the largest goal that passes ($1.55B) at headline level. Both pages use the same words and numbers.
+- **Four measures** are numbered and named. **People** explains why April runs at 133% and how each of two changes brings it to 95%. **Signals** has a four-station picture and small before-and-after bars.
+- **Timeline** marked as illustrative in the banner, the 90-day plan, the footer and the full version.
+- Correction: the full version tested goals in $100M steps and gave $1.40B as the largest goal that passes today. Both pages now test every $50M, and the answer is $1.45B.
+- Accessibility: the keyboard now moves into a popup when it opens on the brief. Leads carry a star, months carry their number and case dots differ in shape, so color is never the only signal. Page buttons are larger on phones.
+- The shared code is in `src/zf_steps.js`.
 
 ## Version 6.2 · December 25, 2026
 - Four additions, on both pages and with no new sections or menus: signals to decide on, the suggested lead for shared prospects with a ready message, risks measured in campaign odds, and gates before a public goal.
