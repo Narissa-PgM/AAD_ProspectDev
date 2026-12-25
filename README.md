@@ -8,18 +8,20 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
 
 ## The visual brief (`index.html`)
-Built for a reader with two minutes. The figures come from the full details, so both pages agree.
-- **First screen:** the question, the recommendation, a gauge against the 70% review line, three steps to switch on or off, a goal slider and three planning cases. Four measures follow, each opening a small picture with its next step.
-- **Six pictures, one for each area of the posting:** a 90-day road with three AVP decisions; 100 people showing who leaves before an ask; ten people and a slider showing what the score adds; an AI line that stops at a person; two Schools and a clearance gate on four sample records; the team and its busiest month.
-- **Every picture ends with a next step, who, when and a measure,** and a link to the matching section in the full details.
-- **Action list by date:** eleven steps in one popup, with a calendar download. It prints on its own.
-- **Full index:** search covers the brief and all 38 sections. Links shared before December 25, 2026 (for example `#lead:l2`) open the same section in `details.html`.
-- **Prints on three pages.** To rebuild: `python3 src/build.py`, `python3 src/brief/data.py`, then `python3 src/brief/build_brief.py`.
+Built for a reader with two minutes, and for one who wants to click. Both pages hold the same 6,001 synthetic records, so every count agrees.
+- **Headline:** the $1.6B campaign decision, today's odds and the 90-day plan. The path under it shows when each lift lands: 52% today, 58% by Day 90, 66% by June 30 when the screening is finished.
+- **Every number, block, person and place opens its cases.** A case list shows who is current (has a gift officer), future (no gift officer yet) or on hold. It can be searched, sorted, downloaded and acted on: assign, record the lead School, or ask for a brief.
+- **Scores show their arithmetic.** A chance of a gift is ten signals times their weights, with a curve, a range and a try-it. A review priority is six parts out of 100, with what would raise it. The campaign odds show their four steps and all 2,000 simulated totals.
+- **Map:** world, continents, countries and U.S. states, with current and future counts, today or after the plan. Places outside the United States show what to check first.
+- **Six pictures, one for each area of the posting,** each with a next step, who, when and a measure. Tasks can be ticked, options chosen, and an AI draft edited and released only after a person checks it.
+- **My steps:** everything done in the visit, with undo, copy and download. Assignments show their effect on the odds. Nothing is sent or stored.
+- **Links shared before December 25, 2026** (for example `#lead:l2`) open the same section in `details.html`. `details.html#prof:p1:P-26806` opens one record.
+- To rebuild: `node src/map/build_shapes.mjs <folder with the map packages>` (only if the shapes change), `python3 src/build.py`, `python3 src/brief/data.py`, then `python3 src/brief/build_brief.py`.
 
 # Full details (`details.html`)
 
 ## The first screen
-- **One decision:** "Is the prospect pipeline ready to support the next campaign?" Three bars show the simulated odds today, the modeled odds with the proposed projects, and the 70% review threshold, next to the recommendation and one button, "Explore the campaign decision".
+- **One decision:** the $1.6B campaign decision, with today's odds and the 90-day plan. Three bars show the simulated odds today, the modeled odds with the proposed projects, and the 70% review threshold, next to the recommendation and one button, "Explore the campaign decision".
 - **Four numbers:** cleared $5M+ prospects with no gift officer, the coverage gap at 3:1, research on time and School agreements at risk, with a note that the first two count different groups.
 - **Three exhibits:** (1) Campaign readiness, with a work-package simulation, simulation noise, assumption range and sensitivity, (2) One Harvard prospect development, with shared prospects by School, a double-counting check, governance and donor trust, (3) Portfolio and resource allocation, an operating map of four programs and every project with Benefits, Capacity, Risk and Milestones lenses and the trade-offs.
 - **More from this sample:** one button opens the six areas, research, peers, RACI, the year wheel, the automation and AI plan, the 96 scenarios and the dated decisions. Menus and the Full index reach everything too.
@@ -54,6 +56,14 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.1 · December 25, 2026
+- New headline on both pages.
+- Charts are live: blocks, bars, dots, flows and trip counts open their cases, on small and enlarged charts, by mouse or keyboard.
+- Score arithmetic for every record, for each signal, for the trip score and for the campaign odds.
+- Map of current and future prospects, on the front page, under New prospects and pipeline growth, and beside Plan a trip. Places are synthetic. Shapes: Natural Earth and U.S. Census Bureau, public domain.
+- Assigning a prospect the plan named keeps that prospect in the plan, so following the plan never lowers its modeled odds.
+- Workbook: a Places sheet with current and future counts by continent, country and state.
 
 ## Version 6.0 · December 25, 2026
 - New front page: a visual brief in pictures, about 830 words against about 5,500 on the earlier leadership page.
