@@ -2,9 +2,21 @@
 
 For the **Executive Director of Prospect Development**, Harvard Alumni Affairs and Development (UDAS), requisition **004544SR**.
 
-- `index.html` · the work sample (single file, opens in any modern browser)
+- `index.html` · **the visual brief**, the page to open first: one answer, four measures, six pictures, six next steps
+- `details.html` · the full details: 38 sections, every exhibit, record, report and source
 - `career-profile.html` · the experience behind it
-- `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside `index.html`; the page links to it.
+- `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
+
+## The visual brief (`index.html`)
+Built for a reader with two minutes. The figures come from the full details, so both pages agree.
+- **First screen:** the question, the recommendation, a gauge against the 70% review line, three steps to switch on or off, a goal slider and three planning cases. Four measures follow, each opening a small picture with its next step.
+- **Six pictures, one for each area of the posting:** a 90-day road with three AVP decisions; 100 people showing who leaves before an ask; ten people and a slider showing what the score adds; an AI line that stops at a person; two Schools and a clearance gate on four sample records; the team and its busiest month.
+- **Every picture ends with a next step, who, when and a measure,** and a link to the matching section in the full details.
+- **Action list by date:** eleven steps in one popup, with a calendar download. It prints on its own.
+- **Full index:** search covers the brief and all 38 sections. Links shared before December 25, 2026 (for example `#lead:l2`) open the same section in `details.html`.
+- **Prints on three pages.** To rebuild: `python3 src/build.py`, `python3 src/brief/data.py`, then `python3 src/brief/build_brief.py`.
+
+# Full details (`details.html`)
 
 ## The first screen
 - **One decision:** "Is the prospect pipeline ready to support the next campaign?" Three bars show the simulated odds today, the modeled odds with the proposed projects, and the 70% review threshold, next to the recommendation and one button, "Explore the campaign decision".
@@ -42,6 +54,11 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.0 · December 25, 2026
+- New front page: a visual brief in pictures, about 830 words against about 5,500 on the earlier leadership page.
+- The full work sample moved, unchanged in content, to `details.html`, with a button back to the brief.
+- Career-profile links point to the full details.
 
 ## Version 5.1 · December 24, 2026
 Integration, consistency and use by a busy reader. No new sections or menus.
