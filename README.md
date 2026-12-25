@@ -17,6 +17,7 @@ Built for a reader with two minutes, and for one who wants to click. Both pages 
 - **Six pictures, one for each area of the posting,** each with a next step, who, when and a measure. Tasks can be ticked, options chosen, and an AI draft edited and released only after a person checks it.
 - **Signals to decide on:** seven synthetic facts from news, events and colleagues. Each shows its evidence, the question to ask first and what a yes would change (rating, chance, campaign odds). Confirm, look further, hold or set a reminder. One post about a family matter is kept out on purpose.
 - **Who should lead a shared prospect:** a suggested route, the points behind it for both Schools, and a short message to edit and copy. The points open the conversation, and two directors agree the lead.
+- **The prospect brief:** every record shows where its brief stands, who writes it, who checks it, who receives it and when. The brief itself opens in one popup: what the record shows (with sources), what is not known yet, what to take care with and how to open the first contact. It is released only after each line is checked.
 - **What could stop the plan:** six risks, each measured in campaign odds by the same simulation. The reader sets how likely each one is, and the order moves.
 - **Gates before a public goal:** six measures with what closes each one, and three that only campaign leadership can answer.
 - **My steps:** opens on the three steps, each with what it adds, who does it, by when and one button. Everything else done in the visit reads the same way: done, what happens next, who, by when, undo. It can be copied as a numbered message or downloaded. Nothing is sent or stored.
@@ -61,6 +62,20 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.6 · December 25, 2026
+- **Why wait, when the gap is only $50M?** Every option side by side, with the odds today and after the three steps. $1.55B passes only after the steps. Today its odds are 59%.
+- **What if the review line were not 70%?** The advice at every line from 50% to 80%. It holds above 65%. At 65% or lower, $1.6B passes once the steps are done. At 51% or lower, it passes today.
+- **What "a person checks first" means:** who checks each kind of AI work, against what, what happens if it fails, and one draft checked line by line.
+- **How the 1,970 hours add up:** task by task, with checking time taken off and a control to test a smaller saving.
+- One line tells the hiring team what the sample shows. The page buttons now read "Opening" and "Area 1 of 6" to match the numbered bar. The briefs comparison says what it means, "still open" says "not asked yet", and the timeline is marked as of December 21, 2026.
+- The shared code is in `src/zj_why.js`.
+
+## Version 6.5 · December 25, 2026
+- **The prospect brief is now a real page, not a label.** "Ask for a brief" leads to the brief, its writer, its second reader, the gift officer who receives it, the due date and where it is kept. A record that already has a brief shows it instead of asking again.
+- **The prospect intelligence cycle** in the full version opens in place. Each of the six steps has its list, who is responsible, what comes out and when. Step 1 lists all 264 top prospects with no gift officer (261 ready to assign, 3 on hold), with search, sort, download and assign.
+- Correction: step 4 of the cycle showed 3 prospects on hold beside the 977 shared ones. Those 3 belong to another group. It now shows how many shared prospects have an agreed lead (267).
+- The shared code is in `src/zh_brief.js` and the six steps are in `src/zi_cycle.js`.
 
 ## Version 6.4 · December 25, 2026
 - Correction: bars in the review priority were drawn against the largest part (28 points), so 10 of 10 filled about a third. Every bar now fills against its own maximum: 10 of 10 is a full bar.
