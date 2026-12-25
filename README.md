@@ -14,6 +14,10 @@ Built for a reader with two minutes, and for one who wants to click. Both pages 
 - **Scores show their arithmetic.** A chance of a gift is ten signals times their weights, with a curve, a range and a try-it. A review priority is six parts out of 100, with what would raise it. The campaign odds show their four steps and all 2,000 simulated totals.
 - **Map:** world, continents, countries and U.S. states, with current and future counts, today or after the plan. Places outside the United States show what to check first.
 - **Six pictures, one for each area of the posting,** each with a next step, who, when and a measure. Tasks can be ticked, options chosen, and an AI draft edited and released only after a person checks it.
+- **Signals to decide on:** seven synthetic facts from news, events and colleagues. Each shows its evidence, the question to ask first and what a yes would change (rating, chance, campaign odds). Confirm, look further, hold or set a reminder. One post about a family matter is kept out on purpose.
+- **Who should lead a shared prospect:** a suggested route, the points behind it for both Schools, and a short message to edit and copy. The points open the conversation, and two directors agree the lead.
+- **What could stop the plan:** six risks, each measured in campaign odds by the same simulation. The reader sets how likely each one is, and the order moves.
+- **Gates before a public goal:** six measures with what closes each one, and three that only campaign leadership can answer.
 - **My steps:** everything done in the visit, with undo, copy and download. Assignments show their effect on the odds. Nothing is sent or stored.
 - **Links shared before December 25, 2026** (for example `#lead:l2`) open the same section in `details.html`. `details.html#prof:p1:P-26806` opens one record.
 - To rebuild: `node src/map/build_shapes.mjs <folder with the map packages>` (only if the shapes change), `python3 src/build.py`, `python3 src/brief/data.py`, then `python3 src/brief/build_brief.py`.
@@ -56,6 +60,12 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.2 · December 25, 2026
+- Four additions, on both pages and with no new sections or menus: signals to decide on, the suggested lead for shared prospects with a ready message, risks measured in campaign odds, and gates before a public goal.
+- Correction: the brief said 42% of shared prospects had one lead. That counted every shared prospect with a gift officer. The count now separates lead agreed (267 of 977, 27%), lead still to agree (141), no gift officer yet (562) and on hold (7).
+- Fix: in the full version, "Undo last" now works while a popup is open.
+- The shared code is in `src/ze_desk.js`.
 
 ## Version 6.1 · December 25, 2026
 - New headline on both pages.
