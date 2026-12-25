@@ -4,6 +4,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 
 - `index.html` · the work sample (single file, opens in any modern browser)
 - `career-profile.html` · the experience behind it
+- `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside `index.html`; the page links to it.
 
 ## The first screen
 - **One decision:** "Is the prospect pipeline ready to support the next campaign?" Three bars show the simulated odds today, the modeled odds with the proposed projects, and the 70% review threshold, next to the recommendation and one button, "Explore the campaign decision".
@@ -18,7 +19,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - **This role:** one section per responsibility, opening with the posting's exact words.
 - **Governance and standards** under every section: one closed panel that opens in place, with tabs for SMARTER, AA&D values (from the posting), SWOT and One Harvard (what the Schools keep, what is shared, how it is coordinated, how we know it works). Related procedures are linked separately below it (owner, trigger, steps, standard time, check, escalation).
 - **Viewing as:** switch roles to see access change. One access matrix (Who sees what) governs every view, section, popup, report and admin action. This is a demonstration in a static page, not security; in practice Harvard's identity system and the CRM's roles would enforce it.
-- **Prospect numbers:** every number opens its own synthetic record: brief, research requests, scores and reasons, relationships, owner and moves, communication history, sensitive notes (by role) and audit trail. P-20614 also carries a full written narrative.
+- **Prospect numbers:** every number opens its own synthetic record: brief, research requests, scores and reasons, relationships, owner and moves, communication history, sensitive notes (by role) and audit trail. Eight records are written in full, one for each point in the relationship.
 - **Full index:** organized by the posting's six areas (job responsibilities, then working sections). Search, or filter by type and by audience. Governance text is searchable but shown inside its parent section, not as separate entries.
 - **Section menus:** each lists the posting's job responsibilities, then the working sections whose home is that area. Every section appears in exactly one menu, with no numbers. Each section carries a short breadcrumb (view › area).
 
@@ -41,6 +42,18 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 5.0 · December 24, 2026
+- **Eight written sample records**, one for each point in the relationship: new identification, qualification, cross-School cultivation, international cultivation, solicitation, foundation stewardship, re-engagement and on hold. Each has its own evidence, moves, contacts, relationships, team conversation and audit trail. The other records use the same structure, generated and marked unconfirmed.
+- **Excel in and out.** Export what a role may see, change it in Excel, and import it back. Every change is checked first (rights, rules, versions) and shown as ready, no right, breaks a rule, changed since export or ignored. An import updates every total that depends on it, shows before and after, is written to the audit trail, and can be undone in one step. A sample edited file shows how it works. The file is read in the browser and is not sent anywhere.
+- **Sample workbook** with 202 prospects and about 800 related rows, live formulas, drop-down lists, a dashboard with charts, a score check with weights you can change, 20 import rules, a data dictionary and a demo sign-in.
+- **Demo sign-in.** Six demo users, each with different rights by section. It asks for no password and says plainly that it is a demonstration. In real use the University's single sign-on and the CRM's roles would do this.
+- **Changes connect.** Recording a clearance, logging a contact, completing a move or importing a file updates the header, review grade, portfolio and pipeline totals, simulation and audit trail together.
+- **New visuals, each tied to a decision:** decision map, where qualified prospects end up, how sure each score is (90% range from the model's own covariance), whether a grade survives different weights, how many research briefs are worth writing (with a slider), a timeline and relationship map on each record, and a map of system connections that says what works in the demo and what would need Harvard IT.
+- **Live integrity checks.** 25 checks on records, written samples, the model, rights and the Excel round trip, run on demand and after an import.
+- **Restricted notes** open only for a stated purpose, and the view is logged. They are never exported.
+- **Corrections.** Every research request now belongs to the prospect's own School and gift officer. A generated record now has one contact history instead of two that could disagree. A prospect shared by two Schools with no owner always shows clearance as pending. Evidence confidence on written records comes from the evidence register. Small shifts in review grades follow from this.
+- **Faster and safer.** The model and simulation load in about half the time with the same results. A page security policy blocks network requests from the page.
 
 ## Version 4.6 · December 24, 2026
 - **One connected record for P-20614.** The December request in the team conversation is now request R-5203 everywhere: requested Dec 18 by Gift officer 03, researched by Researcher 3 with a second review by Researcher 5, due Dec 29, released Dec 21. Research, the team update, moves, communication, the audit trail and the brief all show the same facts. Weekend dates moved to business days. The recognition preference ("not requested") now agrees across tabs.
