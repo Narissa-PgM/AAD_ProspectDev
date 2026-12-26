@@ -67,6 +67,7 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 
 ## Version 7.0 · December 26, 2026
 - **The 3-minute video is on the first screen of `index.html`.** One button under the headline opens it in a popup and plays it, with eight parts to jump to. Closing the popup stops it.
+- **"See the work" is now the first thing on `career-profile.html`,** above the name and photo: the video on the left, the two-page brief on the right.
 - `index.html` is the one page to share: video, brief, tools and links to everything else.
 
 ## Version 6.9 · December 25, 2026
