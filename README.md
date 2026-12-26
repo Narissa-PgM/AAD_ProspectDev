@@ -69,7 +69,7 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **The $1.6B is now one initiative inside a larger campaign.** It was never a goal for all of Harvard, and the pages now say so in the first line, the headline, the footer, the PDF, the career profile and the walkthrough.
 - **"Why $1.6B?" popup.** It sets the sample next to published figures: the last campaign ($9.62B), one School inside it (nearly $1.4B) and one year of gifts (more than $1.5B in fiscal 2026). It says why the size fits the 6,001 invented records, what carries over to a larger goal, and that the sample does not suggest what Harvard should raise.
 - The full version's opening no longer has two buttons for the same popup.
-- **New walkthrough video.** Two minutes, paper-craft style, with a narrator and captions. Eight scenes. Every bar is drawn from its number, and the last scene shows the web address. `video/voice.py`, `video/scenes.py` and `video/film.py` build it. The voice is computer-made (Kokoro, Apache 2.0).
+- **New walkthrough video.** Three minutes, soft paper style, with a narrator and captions. The narration and the three-steps picture come from Gemini Notebook. The other scenes are drawn here, and every bar, dot and dial uses its real number. `video/ex_audio.py`, `video/ex_scenes.py` and `video/ex_film.py` build it. The title line is a computer-made voice (Kokoro, Apache 2.0). Font: Google Sans Flex (SIL Open Font License).
 - "Campaign odds" are now "goal odds", and "simulated campaigns" are now "simulated runs". No number changed.
 
 ## Version 6.8 · December 25, 2026
