@@ -5,7 +5,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `index.html` · **the visual brief**, the page to open first: one decision, three steps, four named measures (assignment, coverage, speed, School service) and one picture for each of the six areas of the role
 - `details.html` · the full details: 38 sections, every exhibit, record, report and source
 - `career-profile.html` · the experience behind it
-- `AAD_ProspectDev_Walkthrough.mp4` · the 45-second walkthrough shown on the career profile. Keep it in the same folder.
+- `AAD_ProspectDev_Walkthrough.mp4` · the walkthrough shown on the career profile. Keep it in the same folder. A new video with the same file name replaces it, with no other change.
 - `AAD_ProspectDev_Brief.pdf` · the two-page brief, for print and email. The visual brief links to it, so keep them together.
 - `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
 
