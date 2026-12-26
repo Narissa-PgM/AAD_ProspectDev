@@ -69,11 +69,12 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **The $1.6B is now one initiative inside a larger campaign.** It was never a goal for all of Harvard, and the pages now say so in the first line, the headline, the footer, the PDF, the career profile and the walkthrough.
 - **"Why $1.6B?" popup.** It sets the sample next to published figures: the last campaign ($9.62B), one School inside it (nearly $1.4B) and one year of gifts (more than $1.5B in fiscal 2026). It says why the size fits the 6,001 invented records, what carries over to a larger goal, and that the sample does not suggest what Harvard should raise.
 - The full version's opening no longer has two buttons for the same popup.
+- **New walkthrough video.** Two minutes, paper-craft style, with a narrator and captions. Eight scenes. Every bar is drawn from its number, and the last scene shows the web address. `video/voice.py`, `video/scenes.py` and `video/film.py` build it. The voice is computer-made (Kokoro, Apache 2.0).
 - "Campaign odds" are now "goal odds", and "simulated campaigns" are now "simulated runs". No number changed.
 
 ## Version 6.8 · December 25, 2026
 - **Career profile, new design.** Same look as the profile at `AAD/career-profile.html`, tailored to this role: five proof points, a 45-second walkthrough, the career timeline, three platform conversions, an operating model in six parts, and every duty in the posting with proof from the career record.
-- **`AAD_ProspectDev_Walkthrough.mp4`** · silent, with captions. It is filmed from `index.html`, so film it again after a visible change there.
+- **`AAD_ProspectDev_Walkthrough.mp4`** · silent, with captions. Replaced in version 6.9 by the narrated video.
 - `cp/build_cp2.py` builds the page. Work-sample figures come from `src/brief/data.json`.
 
 ## Version 6.7 · December 25, 2026
