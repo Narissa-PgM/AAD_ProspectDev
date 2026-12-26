@@ -5,6 +5,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `index.html` · **the visual brief**, the page to open first: one decision, three steps, four named measures (assignment, coverage, speed, School service) and one picture for each of the six areas of the role
 - `details.html` · the full details: 38 sections, every exhibit, record, report and source
 - `career-profile.html` · the experience behind it
+- `AAD_ProspectDev_Brief.pdf` · the two-page brief, for print and email. The visual brief links to it, so keep them together.
 - `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
 
 ## The visual brief (`index.html`)
@@ -62,6 +63,14 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.7 · December 25, 2026
+- **The posting's 13 duties, and where to see each.** One list on the visual brief, in the posting's order. Each duty opens the work behind it.
+- **Budget and vendors:** the plan and forecast by line, what is a lasting saving and what is only timing, a decision on research database B, and a date for every contract.
+- **Training:** six short lessons, who they are for, when, and how we would know they work.
+- **A two-page PDF** (`AAD_ProspectDev_Brief.pdf`) to print, email or attach. `src/brief/pdf.py` builds it from the numbers on `index.html`, so rebuild it after any change.
+- **The goal is marked as invented** in the opening of both pages, the note under the chart, the footer and the PDF. The budget is marked as synthetic and not approved.
+- Harvard's rule for public AI tools now sits beside the example check, with its source. The score popup and the full version say the test records come from the same years the model learned from, and that real use needs a test on later years.
 
 ## Version 6.6 · December 25, 2026
 - **Why wait, when the gap is only $50M?** Every option side by side, with the odds today and after the three steps. $1.55B passes only after the steps. Today its odds are 59%.
