@@ -5,6 +5,7 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `index.html` · **the visual brief**, the page to open first: one decision, three steps, four named measures (assignment, coverage, speed, School service) and one picture for each of the six areas of the role
 - `details.html` · the full details: 38 sections, every exhibit, record, report and source
 - `career-profile.html` · the experience behind it
+- `AAD_ProspectDev_Walkthrough.mp4` · the 45-second walkthrough shown on the career profile. Keep it in the same folder.
 - `AAD_ProspectDev_Brief.pdf` · the two-page brief, for print and email. The visual brief links to it, so keep them together.
 - `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
 
@@ -63,6 +64,17 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 6.9 · December 25, 2026
+- **The $1.6B is now one initiative inside a larger campaign.** It was never a goal for all of Harvard, and the pages now say so in the first line, the headline, the footer, the PDF, the career profile and the walkthrough.
+- **"Why $1.6B?" popup.** It sets the sample next to published figures: the last campaign ($9.62B), one School inside it (nearly $1.4B) and one year of gifts (more than $1.5B in fiscal 2026). It says why the size fits the 6,001 invented records, what carries over to a larger goal, and that the sample does not suggest what Harvard should raise.
+- The full version's opening no longer has two buttons for the same popup.
+- "Campaign odds" are now "goal odds", and "simulated campaigns" are now "simulated runs". No number changed.
+
+## Version 6.8 · December 25, 2026
+- **Career profile, new design.** Same look as the profile at `AAD/career-profile.html`, tailored to this role: five proof points, a 45-second walkthrough, the career timeline, three platform conversions, an operating model in six parts, and every duty in the posting with proof from the career record.
+- **`AAD_ProspectDev_Walkthrough.mp4`** · silent, with captions. It is filmed from `index.html`, so film it again after a visible change there.
+- `cp/build_cp2.py` builds the page. Work-sample figures come from `src/brief/data.json`.
 
 ## Version 6.7 · December 25, 2026
 - **The posting's 13 duties, and where to see each.** One list on the visual brief, in the posting's order. Each duty opens the work behind it.
