@@ -5,22 +5,22 @@ For the **Executive Director of Prospect Development**, Harvard Alumni Affairs a
 - `index.html` · **the visual brief**, the page to open first: one decision, three steps, four named measures (assignment, coverage, speed, School service) and one picture for each of the six areas of the role
 - `details.html` · the full details: 38 sections, every exhibit, record, report and source
 - `career-profile.html` · the experience behind it
-- `AAD_ProspectDev_Walkthrough.mp4` · the walkthrough shown on the career profile. Keep it in the same folder. A new video with the same file name replaces it, with no other change.
+- `AAD_ProspectDev_Walkthrough.mp4` · the 3-minute walkthrough, shown on the visual brief and the career profile. Keep it in the same folder. A new video with the same file name replaces it, with no other change.
 - `AAD_ProspectDev_Brief.pdf` · the two-page brief, for print and email. The visual brief links to it, so keep them together.
 - `AAD_ProspectDev_Records.xlsx` · sample records for import and export, with a dashboard, a score check, an import check and a demo sign-in. Keep it beside the two pages; both link to it.
 
 ## The visual brief (`index.html`)
 Built for a reader with two minutes, and for one who wants to click. Both pages hold the same 6,001 synthetic records, so every count agrees.
-- **Headline:** the decision first (wait to announce the $1.6B goal), then the three steps that lift the odds from 52% to 66% by June 30, and the largest goal that passes the 70% line ($1.55B with the steps, $1.45B today). A chart shows every goal from $1.2B to $2.0B.
+- **Headline:** the decision first (wait to announce the $1.6B initiative), then the three steps that lift the odds from 52% to 66% by June 30, and the largest goal that passes the 70% line ($1.55B with the steps, $1.45B today). A chart shows every goal from $1.2B to $2.0B.
 - **Timeline:** every date is illustrative. Day 1 is January 4, 2027.
 - **Every number, block, person and place opens its cases.** A case list shows who is current (has a gift officer), future (no gift officer yet) or on hold. It can be searched, sorted, downloaded and acted on: assign, record the lead School, or ask for a brief.
 - **Scores show their arithmetic.** A chance of a gift is ten signals times their weights, with a curve, a range and a try-it. A review priority is six parts out of 100: each part shows what the record holds, the points earned and the rule behind them. The weights are a starting proposal, and the page says so. The campaign odds show their four steps and all 2,000 simulated totals.
 - **Map:** world, continents, countries and U.S. states, with current and future counts, today or after the plan. Places outside the United States show what to check first.
 - **Six pictures, one for each area of the posting,** each with a next step, who, when and a measure. Tasks can be ticked, options chosen, and an AI draft edited and released only after a person checks it.
-- **Signals to decide on:** seven synthetic facts from news, events and colleagues. Each shows its evidence, the question to ask first and what a yes would change (rating, chance, campaign odds). Confirm, look further, hold or set a reminder. One post about a family matter is kept out on purpose.
+- **Signals to decide on:** seven synthetic facts from news, events and colleagues. Each shows its evidence, the question to ask first and what a yes would change (rating, chance, goal odds). Confirm, look further, hold or set a reminder. One post about a family matter is kept out on purpose.
 - **Who should lead a shared prospect:** a suggested route, the points behind it for both Schools, and a short message to edit and copy. The points open the conversation, and two directors agree the lead.
 - **The prospect brief:** every record shows where its brief stands, who writes it, who checks it, who receives it and when. The brief itself opens in one popup: what the record shows (with sources), what is not known yet, what to take care with and how to open the first contact. It is released only after each line is checked.
-- **What could stop the plan:** six risks, each measured in campaign odds by the same simulation. The reader sets how likely each one is, and the order moves.
+- **What could stop the plan:** six risks, each measured in goal odds by the same simulation. The reader sets how likely each one is, and the order moves.
 - **Gates before a public goal:** six measures with what closes each one, and three that only campaign leadership can answer.
 - **My steps:** opens on the three steps, each with what it adds, who does it, by when and one button. Everything else done in the visit reads the same way: done, what happens next, who, by when, undo. It can be copied as a numbered message or downloaded. Nothing is sent or stored.
 - **Links shared before December 25, 2026** (for example `#lead:l2`) open the same section in `details.html`. `details.html#prof:p1:P-26806` opens one record.
@@ -64,6 +64,10 @@ Every prospect, School, gift officer and figure is **synthetic**, generated from
 - **Evidence in each responsibility:** benchmarks against the plan (portfolio size, research ratio, conversion, Ohio State's rating-band ratios), Harvard's last campaign and five peer campaigns, AI adoption and Harvard's approved-tool and data-level rules, and the privacy rules that apply to donor information.
 - **End page on every section:** the takeaway, the decision or ask, the projects that deliver it, the evidence, and a button to the next section.
 - **Team help:** nine common situations, each with its procedure and a ready message.
+
+## Version 7.0 · December 26, 2026
+- **The 3-minute video is on the first screen of `index.html`.** One button under the headline opens it in a popup and plays it, with eight parts to jump to. Closing the popup stops it.
+- `index.html` is the one page to share: video, brief, tools and links to everything else.
 
 ## Version 6.9 · December 25, 2026
 - **The $1.6B is now one initiative inside a larger campaign.** It was never a goal for all of Harvard, and the pages now say so in the first line, the headline, the footer, the PDF, the career profile and the walkthrough.
