@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
+<script>/* links keep working where a page's address cannot change, such as a preview panel */
+(function(){var r=history.replaceState,inl=location.protocol==='about:',h='';
+try{history.replaceState=function(s,t,u){try{return r.apply(history,arguments)}catch(e){if(typeof u==='string')h=u.charAt(0)==='#'?u:''}}}catch(e){}
+window.LOC={get hash(){return inl?h:location.hash},set hash(v){if(!inl){location.hash=v;return}v='#'+String(v).replace(/^#/,'');if(v===h)return;h=v==='#'?'':v;setTimeout(function(){dispatchEvent(new Event('hashchange'))},0)}};
+if(inl)addEventListener('click',function(e){if(e.defaultPrevented||!e.target.closest)return;var a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute('href').slice(1),x=id&&document.getElementById(id);LOC.hash=id;if(x)x.scrollIntoView()})})();</script>
 <meta name="description" content="Career profile of Narissara Khomkhai for the Executive Director of Prospect Development, Harvard Alumni Affairs and Development (004544SR): donor records, campaign reporting, data governance, analytics and responsible AI.">
 <meta name="author" content="Narissara Khomkhai">
 <title>Narissara Khomkhai · Career profile · Executive Director of Prospect Development</title><meta property="og:type" content="website"><meta property="og:title" content="Narissara Khomkhai · Career profile · Executive Director of Prospect Development"><meta property="og:description" content="Career profile of Narissara Khomkhai for the Executive Director of Prospect Development, Harvard Alumni Affairs and Development (004544SR): donor records, campaign reporting, data governance, analytics and responsible AI.">
@@ -2172,6 +2177,7 @@ a.arch-node:hover{box-shadow:var(--shadow-sm);transform:translateY(-2px);color:v
       b.setAttribute('aria-pressed', String(b.getAttribute('data-job') === id));
     });
     if (typeof roleDialog.showModal === 'function' && !roleDialog.open) roleDialog.showModal();
+    [roleDialog].concat(Array.prototype.slice.call(roleDialog.querySelectorAll('*'))).forEach(function (e) { if (e.scrollTop) e.scrollTop = 0; }); /* open at the top */
   }
 
   Array.prototype.forEach.call(document.querySelectorAll('[data-job]'), function (btn) {
@@ -2358,7 +2364,7 @@ function render(k){var d=D[k];if(!d)return false;cur=k;
   if(d.l){var q=document.createElement('p'),a=document.createElement('a');a.href=d.l[0];a.target='_blank';a.rel='noopener';a.textContent=d.l[1]+' ↗';q.className='md-l';q.appendChild(a);b.appendChild(q)}
   b.scrollTop=0;$('modelPrev').hidden=$('modelNext').hidden=!sib(k,-1)&&!sib(k,1);
   $('modelPrev').disabled=!sib(k,-1);$('modelNext').disabled=!sib(k,1);return true}
-function open(k,from){if(!render(k))return;opener=from||null;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');$('modelDlgClose').focus()}
+function open(k,from){if(!render(k))return;opener=from||null;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');[dlg].concat([].slice.call(dlg.querySelectorAll('*'))).forEach(function(e){if(e.scrollTop)e.scrollTop=0});$('modelDlgClose').focus()}
 document.addEventListener('click',function(e){var t=e.target.closest('[data-model]');if(!t||dlg.contains(t))return;open(t.getAttribute('data-model'),t)});
 document.addEventListener('keydown',function(e){var t=e.target;if((e.key==='Enter'||e.key===' ')&&t&&t.matches&&t.matches('g[data-model]')){e.preventDefault();open(t.getAttribute('data-model'),t)}});
 $('modelDlgClose').addEventListener('click',function(){dlg.close()});
@@ -2474,7 +2480,7 @@ T.forEach(function(t,i){t.addEventListener('click',function(){tab(t.id.slice(4))
 /* a quick fade, never a visible scroll */
 function go(h){var om=h.indexOf('om-')===0;if(om)tab(h.slice(3));var e=document.getElementById(om?'impact-circle':h);if(!e)return;main.classList.add('fd');setTimeout(function(){var y=h==='top'?0:(om?document.querySelector('.om-tabs'):e).getBoundingClientRect().top+scrollY-document.querySelector('.topbar').offsetHeight-14;window.scrollTo({top:Math.max(0,y),behavior:'instant'});main.classList.remove('fd');var f=om?document.getElementById('omt-'+h.slice(3)):e.querySelector('h2,h3')||e;if(!om)f.setAttribute('tabindex','-1');f.focus({preventScroll:true})},150)}
 document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var h=a.getAttribute('href').slice(1);document.querySelectorAll('.nv.op').forEach(function(n){n.classList.remove('op')});if(document.activeElement)document.activeElement.blur();go(h);try{history.replaceState(null,'','#'+h)}catch(x){}});
-if(location.hash.length>1)setTimeout(function(){go(decodeURIComponent(location.hash.slice(1)))},60);
+if(LOC.hash.length>1)setTimeout(function(){go(decodeURIComponent(LOC.hash.slice(1)))},60);
 })();
 </script>
 <p data-rights style="text-align:center;font-size:13px;margin:16px">© 2026 Narissara Khomkhai. All rights reserved. <a href="https://narissa-pgm.github.io/AAD_ProspectDev/LICENSE.txt">License</a></p></body>

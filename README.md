@@ -276,5 +276,16 @@ Visual first. The Leadership view opens on an executive overview: four KPI cards
 - The Ask button first lists what needs attention, then answers from approved passages. No language model.
 - Model lab: a demonstration trained on generated records, not the sample's prospect scores.
 
+## Links and popups (January 1, 2027)
+- Links work in a preview panel as well as on the website, and every popup opens at its top.
+- Full details opens faster, and a click made while it loads is kept and followed. Tiles with nothing behind them no longer look like buttons.
+- On a phone, the Ask button sits above the tour bar.
+
+## Agent desk (December 31, 2026)
+- Agent desk added: an agent does four jobs from start to finish inside the page, changes its plan when the facts change, checks its own drafts and stops for a yes. It follows written rules and calls no AI service.
+- Jobs: bring April under 100%, test the campaign goal, start on shared prospects, write the weekly note.
+- The Agent desk runs 32 self-tests, all passed: each job after a yes, after a no, with look-only, with a tool that fails once, with a tool that stays broken, and after undo. It also refuses requests that belong to a person.
+- index.html#agent. It never contacts a donor, rates a person or chooses the School that leads.
+
 ## Copyright and license
 © 2026 Narissara Khomkhai. All rights reserved. See LICENSE.txt.
